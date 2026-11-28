@@ -1,0 +1,15 @@
+feature,auc_drop,std
+marital-status,0.04,0.001
+capital-gain,0.0386,0.0014
+age,0.0267,0.0028
+occupation,0.0163,0.0021
+hours-per-week,0.0155,0.002
+relationship,0.0111,0.0009
+education-num,0.0074,0.0015
+capital-loss,0.0067,0.0006
+workclass,0.0038,0.0009
+sex,0.0015,0.0007
+race,0.0008,0.0005
+fnlwgt,0.0007,0.0003
+native-country,0.0005,0.0002
+education,-0.0013,0.001

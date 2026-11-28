@@ -1,0 +1,6 @@
+model,threshold,accuracy,precision_>50K,recall_>50K,f1_>50K,roc_auc,pr_auc
+Majority baseline,0.5,0.761,0.0,0.0,0.0,0.5,0.239
+Logistic regression,0.5,0.854,0.743,0.599,0.663,0.906,0.767
+Random forest,0.5,0.858,0.739,0.63,0.68,0.906,0.776
+"Random forest, balanced classes",0.5,0.848,0.66,0.752,0.703,0.906,0.762
+"Random forest, threshold 0.37 (tuned on train)",0.373,0.85,0.668,0.743,0.704,0.906,0.776
