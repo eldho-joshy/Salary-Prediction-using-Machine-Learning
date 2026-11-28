@@ -43,7 +43,8 @@ Classify salary category (>50K or <=50K) using supervised learning models, with 
 🧑‍💻 **Author:**
 
 Name: Eldho Joshy
-Linkedin: linkedin.com/in/-eldho-joshy-160806-
+
+Linkedin: linkedin.com/in/-eldho-joshy
 
 *If you find this project helpful, feel free to ⭐ the repository!*
 
